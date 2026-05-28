@@ -1,0 +1,1 @@
+DELETE FROM public.videos a USING public.videos b WHERE a.ctid < b.ctid AND a.project_id = b.project_id AND a.tiktok_id = b.tiktok_id AND a.tiktok_id IS NOT NULL; ALTER TABLE public.videos ADD CONSTRAINT videos_project_tiktok_unique UNIQUE (project_id, tiktok_id);

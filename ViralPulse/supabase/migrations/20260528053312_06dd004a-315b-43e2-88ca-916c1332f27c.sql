@@ -1,0 +1,1 @@
+ALTER TABLE public.videos ADD COLUMN IF NOT EXISTS video_analysis jsonb, ADD COLUMN IF NOT EXISTS comments_analysis jsonb, ADD COLUMN IF NOT EXISTS analysis_updated_at timestamptz;
